@@ -6,11 +6,21 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+Nothing yet.
+
+## 0.1 Dev 1 (2026-10-18)
+
+### Graphics presets: WEAK, MEDIOCRE and INSANE
+- The Quality setting is now **Graphics**, with three presets that change how the game looks, not just how many effects it shows.
+- **WEAK** is the game's look so far, made for older PCs.
+- **MEDIOCRE** (the new default) adds wider neon glow, a soft haze around every lamp, smoother edges and more blood per kill.
+- **INSANE** goes all out: light that bounces off the neon onto the floors, wet floors that reflect the city, real fog lit by the lamps, soft shadows and shading in every corner, and even more blood per kill. It needs a strong graphics card and a game restart (Settings offers a RESTART GAME button).
+- If you were on HIGH, you're now on MEDIOCRE, which looks the same and better.
+
 ### Glory kills on F
 - Glory kills are now your call: when an enemy is staggered and close, a
-  gold "F  GLORY KILL" prompt appears under the crosshair (on bosses it says
-  "DEATHBLOW"), and the enemy's marker turns gold. Press F to finish it,
-  just like Doom.
+  gold "F  GLORY KILL" prompt appears under the crosshair and the enemy's
+  marker turns gold. Press F to finish it, just like Doom.
 - Slashing a staggered enemy just cuts it (hard), so you choose between a
   quick kill and the full finisher with its health and cells.
 - F can be pressed a moment early and still counts, and it can be rebound
@@ -43,13 +53,6 @@ Already in the game and on its way in the next download:
 - Smoother on fast screens: your movement and the camera now glide between
   game updates instead of stepping 60 times a second, so a 144 or 240 Hz
   monitor shows every frame of a run, jump, dash or climb.
-
-### Graphics presets: WEAK, MEDIOCRE and INSANE
-- The Quality setting is now **Graphics**, with three presets that change how the game looks, not just how many effects it shows.
-- **WEAK** is the game's look so far, made for older PCs.
-- **MEDIOCRE** (the new default) adds wider neon glow, a soft haze around every lamp, smoother edges and more blood per kill.
-- **INSANE** goes all out: light that bounces off the neon onto the floors, wet floors that reflect the city, real fog lit by the lamps, soft shadows and shading in every corner, and even more blood per kill. It needs a strong graphics card and a game restart (Settings offers a RESTART GAME button).
-- If you were on HIGH, you're now on MEDIOCRE, which looks the same and better.
 
 ### Shin-Kagura goes vertical
 - The rooftop now has six floor heights. The centre is cut open down to a metro platform 10 m below, with service ledges halfway down. A torii bridge crosses the gap, and the north side climbs to a shrine tower and a beacon at the top.
@@ -215,8 +218,8 @@ Already in the game and on its way in the next download:
   for every hit and kill, so big fights don't stutter.
 - Every combat shader is prepared while the game loads, so the first
   shotgun blast, kill or explosion no longer causes a hitch.
-- Quality presets (LOW / MEDIUM / HIGH) trim how much blood, gibs, smoke and
-  sparks pile up on screen. The look stays the same; HIGH keeps the full show.
+- Each graphics preset caps how much blood, gibs, smoke and sparks pile up
+  on screen, so weaker PCs keep a smooth frame rate.
 - Press F3 to show a performance overlay: frame rate, frame time and draw
   calls.
 
@@ -226,8 +229,7 @@ Already in the game and on its way in the next download:
   VSync, frame cap, render scale and field of view; mouse sensitivity and key
   rebinding (two keys per action, mouse buttons too, including F for glory
   kills); and comfort sliders for screen shake and flashes.
-- Everything works with the mouse or the keyboard, applies at once and is
-  remembered next time. F11 and the `[` `]` sensitivity keys are remembered
+- Everything applies at once and is remembered next time. F11 and the `[` `]` sensitivity keys are remembered
   too.
 - Turning flashes below 100% also stops the impact frames from strobing.
 
