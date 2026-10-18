@@ -16,6 +16,17 @@ Already in the game and on its way in the next download:
 - F can be pressed a moment early and still counts, and it can be rebound
   in Settings.
 
+### Nothing spills out or piles up
+- Text stays inside its panels and never sits on other text: the big moments
+  (FINISH, the wave payout, the boss cards, the wave intro, level-up) now
+  take turns instead of stacking.
+- The level-up screen and the pause screen replace the HUD instead of
+  covering half of it. Pausing freezes the big messages until you resume.
+- A level-up earned on a wave's last kills opens after the payout, before
+  the next wave starts.
+- Long tips wrap onto two lines instead of running off the screen, and the
+  results numbers line up in a column.
+
 ### Climb, plunge and a higher double jump
 - Jump at a ledge that's just out of reach and keep pushing toward it: your
   hands grab the edge and you pull yourself up. Only ledges you could really
@@ -51,6 +62,12 @@ Already in the game and on its way in the next download:
 - It is kept up to date with the game: every update that changes what you
   see in play updates the wiki too, and the patch notes there come straight
   from this changelog.
+
+### Sharper text
+- Small text, card text and numbers now use Jersey 10, a true pixel font: every letter has even one-pixel strokes, so nothing smudges together ("1/3" no longer reads "V3"), on any screen size up to 4K.
+- Counters, scores and tables use fixed-width digits, so they hold still while they count.
+- The big titles keep their cyberpunk faces.
+- Settings text sits centred in its boxes, and the title screen no longer peeks out from behind the settings panel.
 
 ### Bosses fight back harder
 - Bosses now read you: hang back and aim at them from range and they step out of the line. Kurokage leaves an afterimage, Tetsugumo leaps back with a shockwave, Shuten barges aside.
