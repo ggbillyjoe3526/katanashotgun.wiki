@@ -6,6 +6,12 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### Seeds you can trust
+- The same seed now always gives the same waves. Before, how you played a wave could change the next waves' enemies and mutators, so a friend on your seed could face a different run.
+- Seeds from earlier versions play differently now.
+- Shotgun spread, enemy attack timing and health orb drops now follow the seed too.
+- Fixed enemies that came out of a tunnel in a group sometimes getting stuck in the tunnel roof on The Well, which stopped the wave from ever ending.
+
 ### Play a friend's seed
 - New **PLAY A SEED** button on the title screen (or press S): type or paste a friend's seed and start a run on it. No more editing a shortcut.
 - Pasting is forgiving: a whole line like "SEED 1A2B-3C4D" works, and the dash fills itself in when you type.
