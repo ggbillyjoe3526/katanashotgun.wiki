@@ -6,6 +6,14 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### Developer menu for testing
+- A hidden DEV menu on F10 for testing and play tests. It can switch off the
+  PS1 pixel look for a plain, full-resolution picture, and has god mode, an
+  autoplay bot, game speed, start wave, forced bosses and mutators, and quick
+  actions like skipping a wave.
+- Runs that use its cheats are marked DEV RUN and never reach the top 10 or
+  give XP or unlocks.
+
 ### Run cards
 - New: press P on the results screen (or click SAVE RUN CARD) to save a picture of your run: score, wave, bosses felled, builds, your best moment and the seed, in your run's neon colours.
 - Cards go in your Pictures folder, in KatanaShotgun. Press O (or click OPEN FOLDER) to open it with the card picked out, ready to drop into Discord or a text.
