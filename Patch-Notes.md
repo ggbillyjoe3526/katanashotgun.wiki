@@ -6,6 +6,12 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### The city is watching (new, to try out)
+- News drones gather around the roof as your combo climbs, keep their lights on you, flash their cameras at big combos and fly off once the combo breaks.
+- Big city screens show your score, kills and combo live, and the best initials and score saved for the seed you're playing.
+- Beat a seed's record and every screen says NEW BEST.
+- WEAK graphics sends fewer drones; none of it changes a fight.
+
 ### Perfect deflect (play-test)
 - Slash an enemy shot in the last moment before it hits you for a PERFECT DEFLECT: a ringing clang, a white flash, and the shot flies back white-hot for 12 times its damage instead of 8.
 - A perfect deflect gives 2 cells instead of 1 and adds a PERFECT DEFLECTS row (150 each) to the end-of-wave tally.
