@@ -6,6 +6,14 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### A new DOJIGIRI katana
+- The katana has a new, detailed model: a dark slab blade with a glowing
+  edge, and a one-piece open-frame hilt with a glowing core, finger spur,
+  bolts and a textured grip.
+- It looks sharp with RETRO LOOK OFF or LIGHT (fine scratches, brushed steel,
+  heat tint near the edge) and keeps the PS1 style on FULL.
+- Your equipped katana look still colours the glowing edge.
+
 ### A softer retro look
 - New RETRO LOOK setting in Settings > Video: OFF, LIGHT or FULL.
 - LIGHT is the new default: the world is drawn twice as sharp (crisp square
