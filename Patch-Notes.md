@@ -6,6 +6,10 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### Run cards
+- New: press P on the results screen (or click SAVE RUN CARD) to save a picture of your run: score, wave, bosses felled, builds, your best moment and the seed, in your run's neon colours.
+- Cards go in your Pictures folder, in KatanaShotgun. Press O (or click OPEN FOLDER) to open it with the card picked out, ready to drop into Discord or a text.
+
 ### Seeds you can trust
 - The same seed now always gives the same waves. Before, how you played a wave could change the next waves' enemies and mutators, so a friend on your seed could face a different run.
 - Seeds from earlier versions play differently now.
