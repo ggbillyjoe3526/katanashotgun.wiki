@@ -6,6 +6,15 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### Cleaner menus
+- The title, pause, level-up and results screens get the same clean look as the fight screen: plain words to click on the left, the city left in view, and panels only where there is a table.
+- Every menu choice is a word you can click; it lights white with a cyan bar when you point at it. QUIT asks once more before it quits.
+- Title: START RUN (or CONTINUE and NEW RUN when a run is saved), PLAY A SEED, HI-SCORES, ARMORY, HOW TO PLAY, SETTINGS and QUIT. The high scores, the armory and the controls now open beside the menu instead of all showing at once. Your best score and Player Level sit in the bottom corner.
+- Pause: RESUME, ARMORY, SETTINGS and QUIT GAME, your builds in the top right corner, and the seed with COPY at the bottom.
+- The armory can now be changed with the mouse: click a row to change your katana edge or shotgun coil.
+- Level-up cards are redrawn to the new design and keep their full text: a coloured ribbon with the card's tag and key, the name, its rank, what it does, and its builds along the bottom. Choosing a card asks "TAKE ...? CLICK AGAIN" in a box under the cards.
+- Results: every stat on one plate, the high-score table beside it with your row lit (type your initials straight into it), NEW BEST under your score, and your Player Level and seed below. RETRY SEED, NEW RUN, RUN CARD and COPY SEED are words along the bottom.
+
 ### A new DOJIGIRI katana
 - The katana has a new, detailed model: a dark slab blade with a glowing
   edge, and a one-piece open-frame hilt with a glowing core, finger spur,
@@ -20,7 +29,7 @@ Already in the game and on its way in the next download:
 - Your combo and the F prompt sit under the frame; kill tags (HEADSHOT, RETURN TO SENDER...) stack just right of it.
 - Every kind of message has its own place and a new one replaces the old: big moments like X10 COMBO and KAMAE BROKEN just under the top row, warnings and hints at the bottom centre (warnings in red).
 - The wave intro, the boss's name card and the cut-ins now show near the top of the screen, clear of your crosshair. The boss reward card deals in at the bottom.
-- The best score is no longer on the fight screen (the title, pause and results screens show it); NEW HI-SCORE still flashes when you pass it.
+- The best score is no longer on the fight screen (the title and results screens show it); NEW HI-SCORE still flashes when you pass it.
 
 ### A softer retro look
 - New RETRO LOOK setting in Settings > Video: OFF, LIGHT or FULL.
@@ -53,7 +62,7 @@ Already in the game and on its way in the next download:
   give XP or unlocks.
 
 ### Run cards
-- New: press P on the results screen (or click SAVE RUN CARD) to save a picture of your run: score, wave, bosses felled, builds, your best moment and the seed, in your run's neon colours.
+- New: press P on the results screen (or click RUN CARD) to save a picture of your run: score, wave, bosses felled, builds, your best moment and the seed, in your run's neon colours.
 - Cards go in your Pictures folder, in KatanaShotgun. Press O (or click OPEN FOLDER) to open it with the card picked out, ready to drop into Discord or a text.
 
 ### Seeds you can trust
