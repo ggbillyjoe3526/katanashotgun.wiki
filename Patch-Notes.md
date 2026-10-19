@@ -6,6 +6,11 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### Katana shading fix
+- The DOJIGIRI katana's textures are baked again with its shading fixed: the
+  blade and hilt were coming out darker than intended, most of all with
+  RETRO LOOK on FULL.
+
 ### Flashier big moments
 - Combo milestones, glory kills and the ONIKIRI now arrive on a blade cut: a slash crosses the top of the screen, the word slams onto a leaning plate, and the plate is sliced in half when it leaves. Big ones slice the picture itself for a moment.
 - Glory kills get three cuts across the screen and angled black bars, and their points now show under GLORY KILL instead of in the kill tags.
