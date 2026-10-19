@@ -6,6 +6,16 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### A softer retro look
+- New RETRO LOOK setting in Settings > Video: OFF, LIGHT or FULL.
+- LIGHT is the new default: the world is drawn twice as sharp (crisp square
+  pixels, 960x540 on a 1080p or 4K screen), with gentler wobble, smooth
+  textures and only a faint dither, scanline and colour fringe.
+- FULL is the old, chunky PS1 look, unchanged. OFF is a clean, full
+  resolution picture.
+- Saved settings move to LIGHT. If you had switched the retro look off in the
+  DEV menu, it stays off.
+
 ### The city is watching (new, to try out)
 - News drones gather around the roof as your combo climbs, keep their lights on you, flash their cameras at big combos and fly off once the combo breaks.
 - Big city screens show your score, kills and combo live, and the best initials and score saved for the seed you're playing.
@@ -20,10 +30,9 @@ Already in the game and on its way in the next download:
 - Deflecting early still works exactly as before. This is an experiment: it may be retuned or removed after play-testing.
 
 ### Developer menu for testing
-- A hidden DEV menu on F10 for testing and play tests. It can switch off the
-  PS1 pixel look for a plain, full-resolution picture, and has god mode, an
-  autoplay bot, game speed, start wave, forced bosses and mutators, and quick
-  actions like skipping a wave.
+- A hidden DEV menu on F10 for testing and play tests: god mode, an autoplay
+  bot, game speed, start wave, forced bosses and mutators, and quick actions
+  like skipping a wave.
 - Runs that use its cheats are marked DEV RUN and never reach the top 10 or
   give XP or unlocks.
 
