@@ -11,6 +11,12 @@ Already in the game and on its way in the next download:
 - Steer while you fly to land on the level above, or hold nothing and drop back onto the pad.
 - A pad now only fires when you stand on its own floor, never from the floor underneath it.
 
+### Bosses arrive where you can see them
+- Every boss now drops in right where you're looking, usually on your own floor, and lands with a slam and a shake. No more turning round looking for Kurokage.
+- Bosses no longer throw themselves off ledges: Kurokage's dash-slash, Shuten's charge and the NULL CROSS lines stop at the edge, and sidesteps only go where there is floor, so a boss never ends up in the pit leaving you to wait.
+- Kurokage only starts a dash-slash when he can actually reach you, and Shuten saves his leap, charge and fan volley for when he's close and on your level.
+- Shuten and other big bodies now step down off ledges into the pit properly instead of getting stuck on the edge.
+
 ### Enemies fight with weapons you can read
 - Every grunt now carries a nata, a long cleaver with a neon edge, and every brute a studded kanabo club. No enemy hurts you just by standing close any more: you see the weapon raised, then swung.
 - Each attack telegraphs on the weapon itself: a glint at its tip as the windup starts, the edge heating to red, then a white-hot blow and a red arc where it cut.
