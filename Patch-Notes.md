@@ -11,6 +11,12 @@ Already in the game and on its way in the next download:
 - Steer while you fly to land on the level above, or hold nothing and drop back onto the pad.
 - A pad now only fires when you stand on its own floor, never from the floor underneath it.
 
+### Back to the main menu after a run
+- The results screen now has MAIN MENU in the top-left corner. Click it or press Esc to go back to the title screen instead of starting another run.
+
+### One retro look
+- RETRO LOOK in Settings > Video is now just LIGHT or OFF. The chunky FULL look is gone; if you had it picked, the game starts on LIGHT.
+
 ## 0.1 Dev 2 (2026-10-20)
 
 ### Seeds you can trust
