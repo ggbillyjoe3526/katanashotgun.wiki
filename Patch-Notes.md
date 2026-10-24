@@ -6,6 +6,11 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### Soda cans play-test switch fixed
+- Turning SODA CANS on in the DEV menu (F10, RUN tab) on the title screen now gives you cans in the run you start next. Before, it only worked after restarting the game, so no can ever showed up.
+- Turning it on during a run now brings cans from the next wave. That run then makes no top 10 entry, like any run with cans.
+- Reminder: the first can turns up on wave 2, and boss waves never have cans. Look for a tall light pillar in the can's colour.
+
 ### Bug fixes
 - A wave no longer ends while its last enemies are still dropping in. If you cleared the field just before the final group arrived, the tally used to start with them still alive.
 - The white impact frames in glory kills now last their intended time instead of being cut to a single frame by the hit freeze, and screen flashes no longer jump ahead when a hit freeze starts.
