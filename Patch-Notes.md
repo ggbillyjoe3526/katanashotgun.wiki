@@ -6,6 +6,11 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+### Pit ramps out of the way
+- The two ramps in The Well's metro pit now run along the service walls and end straight on the balconies, so the middle of the pit is open floor.
+- A lit wall a hop high guards the bottom of each ramp's open side, so you can't trip on the ramp's edge any more.
+- The pit's geyser pad and its 3 m crate moved a little to make room.
+
 ### Quality of life
 - Esc now closes the pause screen too, and the click that closes it no longer swings the katana or fires the shotgun.
 - When a wave is down to its last three foes, small orange arrows at the screen's edge point to the ones you can't see, and a chevron marks far ones on screen. A boss off screen gets a bigger arrow.
@@ -18,6 +23,11 @@ Already in the game and on its way in the next download:
 - The [ and ] keys now show the new mouse sensitivity for a moment. New COMFORT settings: crosshair size and colour.
 - Pressing dash with no charge left now flashes the dash lights red with a dull clunk.
 - Below 30% health a quiet heartbeat plays under the music.
+
+### No more snagging on small props
+- On The Well's roof you no longer catch on low clutter mid-sprint. Skylights now sit flush with the floor, so you run straight across them.
+- The small crate rows and air-con boxes are now a clear hop high (1.2 m), so they read as something to jump, not something to trip on.
+- The pipe benches along the roof edge now back right onto the parapet.
 
 ### Soda cans play-test switch fixed
 - Turning SODA CANS on in the DEV menu (F10, RUN tab) on the title screen now gives you cans in the run you start next. Before, it only worked after restarting the game, so no can ever showed up.
