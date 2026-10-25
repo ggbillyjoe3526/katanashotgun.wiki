@@ -6,10 +6,47 @@ What changed in each version of KATANA / SHOTGUN, newest first. Downloads are on
 
 Already in the game and on its way in the next download:
 
+Nothing yet.
+
+## 0.1 Dev 3 (2026-10-25)
+
+### Enemies fight with weapons you can read
+- Every grunt now carries a nata, a long cleaver with a neon edge, and every brute a studded kanabo club. No enemy hurts you just by standing close any more: you see the weapon raised, then swung.
+- Each attack telegraphs on the weapon itself: a glint at its tip as the windup starts, the edge heating to red, then a white-hot blow and a red arc where it cut.
+- When something hits you, a red arrow round your crosshair points at it.
+
+### Hits you can feel
+- Every hit you land flashes an X round the crosshair with a sharp tick: gold for a shotgun headshot, red with a deeper knock for a kill.
+- A slightly longer freeze on impact (longer on a kill), enemies flinching back from your blows, the view jolting along your cut, and a bright streak across each body the katana cuts.
+
+### Aim assist
+- New AIM ASSIST setting (Settings, Controls), on by default. A slash that would hit nothing pulls you onto an enemy just out of reach, and a shotgun blast that only just misses bends onto the body. Turn it off for pure aim.
+
+### Hands, a bigger katana and a wider view
+- You can now see your hands: armoured cyber hands grip the katana's handle and the shotgun, finger on the trigger. Their light lines take your weapon look's colour.
+- The katana is bigger and turned so you see the flat of the blade instead of a thin edge, held upright on the left.
+- The view no longer feels zoomed in: your eyes sit at proper head height, level with a grunt's, and both weapons are smaller and tucked into the corners so more of the city shows. Your body is the same size, so jumps, ledge grabs and plunges work as before.
+
+### Bosses arrive where you can see them
+- Every boss now drops in right where you're looking, usually on your own floor, and lands with a slam and a shake. No more turning round looking for Kurokage.
+- Bosses no longer throw themselves off ledges: Kurokage's dash-slash, Shuten's charge and the NULL CROSS lines stop at the edge, and sidesteps only go where there is floor, so a boss never ends up in the pit leaving you to wait.
+- Kurokage only starts a dash-slash when he can actually reach you, and Shuten saves his leap, charge and fan volley for when he's close and on your level.
+- Shuten and other big bodies now step down off ledges into the pit properly instead of getting stuck on the edge.
+
+### Geyser pads on every level
+- Eight new geyser pads on The Well: two on the service ledges, four on the roof and one at the north end of each side catwalk. Each throws you about 9 m straight up, so every level now has a launch into a plunge attack.
+- Steer while you fly to land on the level above, or hold nothing and drop back onto the pad.
+- A pad now only fires when you stand on its own floor, never from the floor underneath it.
+
 ### Pit ramps out of the way
 - The two ramps in The Well's metro pit now run along the service walls and end straight on the balconies, so the middle of the pit is open floor.
 - A lit wall a hop high guards the bottom of each ramp's open side, so you can't trip on the ramp's edge any more.
 - The pit's geyser pad and its 3 m crate moved a little to make room.
+
+### No more snagging on small props
+- On The Well's roof you no longer catch on low clutter mid-sprint. Skylights now sit flush with the floor, so you run straight across them.
+- The small crate rows and air-con boxes are now a clear hop high (1.2 m), so they read as something to jump, not something to trip on.
+- The pipe benches along the roof edge now back right onto the parapet.
 
 ### Quality of life
 - Esc now closes the pause screen too, and the click that closes it no longer swings the katana or fires the shotgun.
@@ -24,15 +61,11 @@ Already in the game and on its way in the next download:
 - Pressing dash with no charge left now flashes the dash lights red with a dull clunk.
 - Below 30% health a quiet heartbeat plays under the music.
 
-### No more snagging on small props
-- On The Well's roof you no longer catch on low clutter mid-sprint. Skylights now sit flush with the floor, so you run straight across them.
-- The small crate rows and air-con boxes are now a clear hop high (1.2 m), so they read as something to jump, not something to trip on.
-- The pipe benches along the roof edge now back right onto the parapet.
+### Back to the main menu after a run
+- The results screen now has MAIN MENU in the top-left corner. Click it or press Esc to go back to the title screen instead of starting another run.
 
-### Soda cans play-test switch fixed
-- Turning SODA CANS on in the DEV menu (F10, RUN tab) on the title screen now gives you cans in the run you start next. Before, it only worked after restarting the game, so no can ever showed up.
-- Turning it on during a run now brings cans from the next wave. That run then makes no top 10 entry, like any run with cans.
-- Reminder: the first can turns up on wave 2, and boss waves never have cans. Look for a tall light pillar in the can's colour.
+### One retro look
+- RETRO LOOK in Settings > Video is now just LIGHT or OFF. The chunky FULL look is gone; if you had it picked, the game starts on LIGHT.
 
 ### Bug fixes
 - A wave no longer ends while its last enemies are still dropping in. If you cleared the field just before the final group arrived, the tally used to start with them still alive.
@@ -60,39 +93,10 @@ Already in the game and on its way in the next download:
 - A puddle no longer sits inside the solid block at the bottom of The Well.
 - The weather on each seed is now locked in for good: future changes to the map can no longer change a seed's rain. This was a one-time change, so a seed from 0.1 Dev 2 may now have different rain, and the city towers around The Well are arranged differently.
 
-### Hands, a bigger katana and a wider view
-- You can now see your hands: armoured cyber hands grip the katana's handle and the shotgun, finger on the trigger. Their light lines take your weapon look's colour.
-- The katana is bigger and turned so you see the flat of the blade instead of a thin edge, held upright on the left.
-- The view no longer feels zoomed in: your eyes sit at proper head height, level with a grunt's, and both weapons are smaller and tucked into the corners so more of the city shows. Your body is the same size, so jumps, ledge grabs and plunges work as before.
-
-### Geyser pads on every level
-- Eight new geyser pads on The Well: two on the service ledges, four on the roof and one at the north end of each side catwalk. Each throws you about 9 m straight up, so every level now has a launch into a plunge attack.
-- Steer while you fly to land on the level above, or hold nothing and drop back onto the pad.
-- A pad now only fires when you stand on its own floor, never from the floor underneath it.
-
-### Bosses arrive where you can see them
-- Every boss now drops in right where you're looking, usually on your own floor, and lands with a slam and a shake. No more turning round looking for Kurokage.
-- Bosses no longer throw themselves off ledges: Kurokage's dash-slash, Shuten's charge and the NULL CROSS lines stop at the edge, and sidesteps only go where there is floor, so a boss never ends up in the pit leaving you to wait.
-- Kurokage only starts a dash-slash when he can actually reach you, and Shuten saves his leap, charge and fan volley for when he's close and on your level.
-- Shuten and other big bodies now step down off ledges into the pit properly instead of getting stuck on the edge.
-
-### Enemies fight with weapons you can read
-- Every grunt now carries a nata, a long cleaver with a neon edge, and every brute a studded kanabo club. No enemy hurts you just by standing close any more: you see the weapon raised, then swung.
-- Each attack telegraphs on the weapon itself: a glint at its tip as the windup starts, the edge heating to red, then a white-hot blow and a red arc where it cut.
-- When something hits you, a red arrow round your crosshair points at it.
-
-### Hits you can feel
-- Every hit you land flashes an X round the crosshair with a sharp tick: gold for a shotgun headshot, red with a deeper knock for a kill.
-- A slightly longer freeze on impact (longer on a kill), enemies flinching back from your blows, the view jolting along your cut, and a bright streak across each body the katana cuts.
-
-### Aim assist
-- New AIM ASSIST setting (Settings, Controls), on by default. A slash that would hit nothing pulls you onto an enemy just out of reach, and a shotgun blast that only just misses bends onto the body. Turn it off for pure aim.
-
-### Back to the main menu after a run
-- The results screen now has MAIN MENU in the top-left corner. Click it or press Esc to go back to the title screen instead of starting another run.
-
-### One retro look
-- RETRO LOOK in Settings > Video is now just LIGHT or OFF. The chunky FULL look is gone; if you had it picked, the game starts on LIGHT.
+### Soda cans play-test switch fixed
+- Turning SODA CANS on in the DEV menu (F10, RUN tab) on the title screen now gives you cans in the run you start next. Before, it only worked after restarting the game, so no can ever showed up.
+- Turning it on during a run now brings cans from the next wave. That run then makes no top 10 entry, like any run with cans.
+- Reminder: the first can turns up on wave 2, and boss waves never have cans. Look for a tall light pillar in the can's colour.
 
 ## 0.1 Dev 2 (2026-10-20)
 
